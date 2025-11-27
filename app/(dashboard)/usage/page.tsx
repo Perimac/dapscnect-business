@@ -17,7 +17,7 @@ export default function UsagePage() {
 
       <UsageFilters onApply={setFilters} />
 
-      <UsageChart range="current_month" />
+      <UsageChart initialRange="30d" />
 
       <UsageReportTable key={`${filters.email}-${filters.status}`} />
     </div>
